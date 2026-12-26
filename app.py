@@ -1,5 +1,5 @@
-def add(x):
-    return x+x
+def add(x,y,z):
+    return x+y+z
 def sub(x,y):
     return x-y
 def mult(x):
